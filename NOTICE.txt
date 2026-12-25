@@ -1,0 +1,1 @@
+Changed from Qwen/Qwen3-0.6B (Apache-2.0, see LICENSE.txt): trained further with LoRA to point at the facts of a business in a text, merged, and reduced to 4 bits. 23-Dec-2026.
